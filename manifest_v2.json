@@ -24,10 +24,14 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file_name": "downloads/LUMEN-Skyhue-Watch6.face",
-      "versionCode": 65792,
+      "versionCode": 65793,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "修复AOD零下温度不识别的问题"
+        },
         {
           "version": "1.1.0",
           "content": "增加AOD息屏显示\n增加电量显示\n适配12小时制\n移动界面布局，避免一些遮挡问题"
@@ -35,10 +39,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file_name": "downloads/LUMEN-Skyhue-Band10.face",
-      "versionCode": 65792,
+      "versionCode": 65793,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "修复AOD零下温度不识别的问题"
+        },
         {
           "version": "1.1.0",
           "content": "增加AOD息屏显示\n增加电量显示\n适配12小时制\n移动界面布局，避免一些遮挡问题"
@@ -46,10 +54,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file_name": "downloads/LUMEN-Skyhue-Band10Pro.face",
-      "versionCode": 65792,
+      "versionCode": 65793,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "修复AOD零下温度不识别的问题"
+        },
         {
           "version": "1.1.0",
           "content": "增加AOD息屏显示\n增加电量显示\n适配12小时制\n移动界面布局，避免一些遮挡问题"
@@ -57,10 +69,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file_name": "downloads/LUMEN-Skyhue-Band10.face",
-      "versionCode": 65792,
+      "versionCode": 65793,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "修复AOD零下温度不识别的问题"
+        },
         {
           "version": "1.1.0",
           "content": "增加AOD息屏显示\n增加电量显示\n适配12小时制\n移动界面布局，避免一些遮挡问题"
@@ -68,10 +84,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file_name": "downloads/LUMEN-Skyhue-Band9.face",
-      "versionCode": 65792,
+      "versionCode": 65793,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "修复AOD零下温度不识别的问题"
+        },
         {
           "version": "1.1.0",
           "content": "增加AOD息屏显示\n增加电量显示\n适配12小时制\n移动界面布局，避免一些遮挡问题"
@@ -79,10 +99,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file_name": "downloads/LUMEN-Skyhue-Band9Pro.face",
-      "versionCode": 65792,
+      "versionCode": 65793,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "修复AOD零下温度不识别的问题"
+        },
         {
           "version": "1.1.0",
           "content": "增加AOD息屏显示\n增加电量显示\n适配12小时制\n移动界面布局，避免一些遮挡问题"
@@ -90,10 +114,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file_name": "downloads/LUMEN-Skyhue-Band10.face",
-      "versionCode": 65792,
+      "versionCode": 65793,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "修复AOD零下温度不识别的问题"
+        },
         {
           "version": "1.1.0",
           "content": "增加AOD息屏显示\n增加电量显示\n适配12小时制\n移动界面布局，避免一些遮挡问题"
@@ -101,10 +129,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file_name": "downloads/LUMEN-Skyhue-Band10.face",
-      "versionCode": 65792,
+      "versionCode": 65793,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "修复AOD零下温度不识别的问题"
+        },
         {
           "version": "1.1.0",
           "content": "增加AOD息屏显示\n增加电量显示\n适配12小时制\n移动界面布局，避免一些遮挡问题"
