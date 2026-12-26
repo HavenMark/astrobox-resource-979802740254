@@ -24,10 +24,14 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "file_name": "downloads/LUMEN-Skyhue-Watch6.face",
-      "versionCode": 65793,
+      "versionCode": 66048,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "放大信息区\n新增点击信息区进行中英文切换\n优化部分界面细节\n修改AOD显示内容"
+        },
         {
           "version": "1.1.1",
           "content": "修复AOD零下温度不识别的问题"
@@ -39,10 +43,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "file_name": "downloads/LUMEN-Skyhue-Band10.face",
-      "versionCode": 65793,
+      "versionCode": 66048,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "放大信息区\n新增点击信息区进行中英文切换\n优化部分界面细节\n修改AOD显示内容"
+        },
         {
           "version": "1.1.1",
           "content": "修复AOD零下温度不识别的问题"
@@ -54,10 +62,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "file_name": "downloads/LUMEN-Skyhue-Band10Pro.face",
-      "versionCode": 65793,
+      "versionCode": 66048,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "放大信息区\n新增点击信息区进行中英文切换\n优化部分界面细节\n修改AOD显示内容"
+        },
         {
           "version": "1.1.1",
           "content": "修复AOD零下温度不识别的问题"
@@ -69,10 +81,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "file_name": "downloads/LUMEN-Skyhue-Band10.face",
-      "versionCode": 65793,
+      "versionCode": 66048,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "放大信息区\n新增点击信息区进行中英文切换\n优化部分界面细节\n修改AOD显示内容"
+        },
         {
           "version": "1.1.1",
           "content": "修复AOD零下温度不识别的问题"
@@ -84,10 +100,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "file_name": "downloads/LUMEN-Skyhue-Band9.face",
-      "versionCode": 65793,
+      "versionCode": 66048,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "放大信息区\n新增点击信息区进行中英文切换\n优化部分界面细节\n修改AOD显示内容"
+        },
         {
           "version": "1.1.1",
           "content": "修复AOD零下温度不识别的问题"
@@ -99,10 +119,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "file_name": "downloads/LUMEN-Skyhue-Band9Pro.face",
-      "versionCode": 65793,
+      "versionCode": 66048,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "放大信息区\n新增点击信息区进行中英文切换\n优化部分界面细节\n修改AOD显示内容"
+        },
         {
           "version": "1.1.1",
           "content": "修复AOD零下温度不识别的问题"
@@ -114,10 +138,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "file_name": "downloads/LUMEN-Skyhue-Band10.face",
-      "versionCode": 65793,
+      "versionCode": 66048,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "放大信息区\n新增点击信息区进行中英文切换\n优化部分界面细节\n修改AOD显示内容"
+        },
         {
           "version": "1.1.1",
           "content": "修复AOD零下温度不识别的问题"
@@ -129,10 +157,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "file_name": "downloads/LUMEN-Skyhue-Band10.face",
-      "versionCode": 65793,
+      "versionCode": 66048,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "放大信息区\n新增点击信息区进行中英文切换\n优化部分界面细节\n修改AOD显示内容"
+        },
         {
           "version": "1.1.1",
           "content": "修复AOD零下温度不识别的问题"
